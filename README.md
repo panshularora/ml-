@@ -6,13 +6,13 @@ Scripts and notebooks from learning classical machine learning, plus a few first
 |---|---|
 | `practicelinearegression.py`, `practicelinearegression2.py` | Linear regression with gradient descent, from scratch in NumPy |
 | `projectlinearreg.py` | Linear regression on the Ecommerce Customers dataset |
-| `projectlogisticregression.py` | Logistic regression, with cleaning and exploratory plots |
+| `projectlogisticregression.py` | Logistic regression on breast cancer data (malignant or benign) |
 | `test1.py` | Predicting the next day's AAPL close with linear regression |
-| `test2.py` | Regression on the Telco customer churn data |
-| `test3.py` | Exploratory analysis and regression on `data.csv` |
-| `titanicsurvival.py`, `titanic_survival.ipynb` | Titanic survival, comparing scikit-learn models and XGBoost |
+| `test2.py` | Predicting customer churn on the Telco data with logistic regression |
+| `test3.py` | Recency, frequency and spend per customer from the retail sales in `data.csv`, then a random forest |
+| `titanic_survival.ipynb` | Titanic survival with a random forest (`titanicsurvival.py` is an early start that only loads the data) |
 | `digit recognition.py`, `cifar10imageclassification.py` | CNNs on MNIST and CIFAR-10 (TensorFlow) |
-| `catordog.py` | Cat vs dog classifier on a pretrained VGG16 |
+| `catordog.py` | Unfinished: the imports and paths for a cat vs dog classifier on VGG16 |
 | `kaggle/` | Kaggle notebooks: heart disease, housing prices, Titanic |
 | `model1.py` | Unrelated experiment: generating PowerPoint slides with Gemini (needs an API key in `.env`) |
 

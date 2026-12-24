@@ -312,10 +312,10 @@ except ValueError as e:
 
 
     # Generate a presentation
-topic = "HITLER"  # Change this to your desired topic
+topic = "Artificial intelligence"  # Change this to your desired topic
 num_slides = 4  # Change this to your desired number of slides
 
 try:
-    output_file = generator.generate_presentation(topic, num_slides, "hitler.pptx")
+    output_file = generator.generate_presentation(topic, num_slides, "presentation.pptx")
 except Exception as e:
     print(e)
